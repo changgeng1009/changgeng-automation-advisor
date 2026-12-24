@@ -1,0 +1,11 @@
+{
+  "order_headers": ["订单号", "订单编号"],
+  "amount_headers": ["含税金额", "金额"],
+  "formula_policy": "reject",
+  "currency": "CNY",
+  "amount_decimals": 2,
+  "overrides": {
+    "合成甲.xlsx": {"sheet": "首批", "header_row": 2},
+    "合成乙.xlsx": {"sheet": "补单", "order_headers": ["单据编码"], "amount_headers": ["交易金额"]}
+  }
+}

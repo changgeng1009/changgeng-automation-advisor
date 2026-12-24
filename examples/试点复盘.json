@@ -1,0 +1,49 @@
+{
+  "title": "合成订单核对试点复盘",
+  "step_id": "orders",
+  "plan": {
+    "sample_rule": "正常、重复及异常各取代表工作批，基准和试点使用同一批副本，异常另外计入试点总时长",
+    "baseline": "合成手动处理记录 01–03",
+    "operator": "示例试点负责人",
+    "rollback": "停用工具输出，回到冻结的人工对账表，复核所有受影响批号"
+  },
+  "thresholds": {
+    "min_samples": 3,
+    "min_saved_pct": 40,
+    "max_errors": 0
+  },
+  "samples": [
+    {
+      "id": "day-1",
+      "before": 30,
+      "after": 13,
+      "errors": 0,
+      "evidence": "合成计时与对账记录 P1",
+      "kind": "实测"
+    },
+    {
+      "id": "day-2",
+      "before": 25,
+      "after": 12,
+      "errors": 0,
+      "evidence": "合成计时与对账记录 P2",
+      "kind": "实测"
+    },
+    {
+      "id": "day-3",
+      "before": 20,
+      "after": 10,
+      "errors": 0,
+      "evidence": "合成计时与对账记录 P3",
+      "kind": "实测"
+    },
+    {
+      "id": "next",
+      "before": 18,
+      "after": 7,
+      "errors": 0,
+      "evidence": "下次试点拟验证",
+      "kind": "预期"
+    }
+  ]
+}

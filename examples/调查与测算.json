@@ -1,0 +1,139 @@
+{
+  "title": "合成商店月度订单对账",
+  "scope": "仅测试副本中的跨工作簿金额汇总与异常回查",
+  "software": "现有表格软件及本机 Python",
+  "budget": "每月现金支出上限由试点负责人复核",
+  "constraints": "仅一类货币；重号争议逐单复核；原文件只读",
+  "sources": [
+    "合成流程访谈第 1–3 段",
+    "合成基准记录 R1"
+  ],
+  "steps": [
+    {
+      "id": "orders",
+      "name": "汇总及重复识别",
+      "risk": "低",
+      "judgement": "规则",
+      "difficulty": "低",
+      "evidence": "合成访谈第 1 段与计时记录 R1",
+      "dependencies": [],
+      "preferred": "脚本",
+      "options": {
+        "现有软件": {
+          "status": "可试点",
+          "cost": "已有许可",
+          "prerequisite": "固定列名并核实重复规则",
+          "evidence": "合成环境清单 1"
+        },
+        "公式": {
+          "status": "可试点",
+          "cost": "用现有软件，需每次维护引用",
+          "prerequisite": "工作簿名和列统一",
+          "evidence": "合成环境清单 2"
+        },
+        "脚本": {
+          "status": "可试点",
+          "cost": "预计一次性 4 小时实施及 2 小时培训",
+          "prerequisite": "本地有 Python 及可写隔离目录",
+          "evidence": "已确认试点条件"
+        },
+        "AI工具": {
+          "status": "不适用",
+          "cost": "推理费用待询",
+          "prerequisite": "获准处理资料并复核识别错误",
+          "evidence": "此步骤为固定规则"
+        },
+        "系统集成": {
+          "status": "受阻",
+          "cost": "需核接口与维护成本",
+          "prerequisite": "供应商提供测试 API",
+          "evidence": "虚构系统清单暂无合同"
+        },
+        "维持现状": {
+          "status": "可试点",
+          "cost": "当前人工每月 30 小时",
+          "prerequisite": "保留原作业作为对照",
+          "evidence": "合成基准 R1"
+        }
+      },
+      "measurement": {
+        "runs_month": {
+          "value": 120,
+          "kind": "实测",
+          "source": "合成工作抽样 R1"
+        },
+        "manual_minutes": {
+          "value": 15,
+          "kind": "实测",
+          "source": "合成工作抽样 R1"
+        },
+        "automated_minutes": {
+          "value": 5,
+          "kind": "预期",
+          "source": "隔离试点计时目标"
+        },
+        "exception_rate": {
+          "value": "0.10",
+          "kind": "预期",
+          "source": "试点假设"
+        },
+        "exception_minutes": {
+          "value": 20,
+          "kind": "预期",
+          "source": "试点假设"
+        },
+        "maintenance_hours": {
+          "value": 2,
+          "kind": "预期",
+          "source": "维护计划"
+        },
+        "setup_hours": {
+          "value": 4,
+          "kind": "预期",
+          "source": "实施计划"
+        },
+        "training_hours": {
+          "value": 2,
+          "kind": "预期",
+          "source": "培训计划"
+        },
+        "hour_value": {
+          "value": 60,
+          "kind": "预期",
+          "source": "人时机会价值约定"
+        },
+        "cash_saved_month": {
+          "value": 0,
+          "kind": "实测",
+          "source": "基准未发生可撤销外采支出"
+        },
+        "cash_run_month": {
+          "value": 50,
+          "kind": "预期",
+          "source": "预算草稿"
+        },
+        "cash_setup": {
+          "value": 100,
+          "kind": "预期",
+          "source": "虚构报价"
+        }
+      }
+    },
+    {
+      "id": "approval",
+      "name": "争议订单批准",
+      "risk": "高",
+      "judgement": "人工决定",
+      "difficulty": "中",
+      "evidence": "合成访谈第 3 段审批规定",
+      "preferred": "维持现状",
+      "measurement": {
+        "runs_month": {
+          "value": 8,
+          "kind": "实测",
+          "source": "合成工作抽样 R1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "商品": "AI自动化机会分析师",
+  "技术名": "changgeng-automation-advisor",
+  "版本": "1.0.2",
+  "运行环境": "Python 3.10+ 标准库",
+  "档案格式": 1,
+  "渠道结构": "一个技能根目录；资源至多下沉一层",
+  "发行许可": "LICENSE.txt",
+  "运行件授权": "references/生成订单工具授权.txt",
+  "成员清单": [
+    {
+      "路径": "changgeng-automation-advisor/.gitattributes",
+      "字节": 8,
+      "SHA-256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "路径": "changgeng-automation-advisor/LICENSE.txt",
+      "字节": 2032,
+      "SHA-256": "235f072939c7570825f0e5256306d465b8c942d47ff0c66cc04acd7a7129ace2"
+    },
+    {
+      "路径": "changgeng-automation-advisor/README.md",
+      "字节": 1445,
+      "SHA-256": "f7316fcf29f2a8269077bf8622ebfa71145956a1378114b16d7d5ac2682174a3"
+    },
+    {
+      "路径": "changgeng-automation-advisor/SKILL.md",
+      "字节": 3579,
+      "SHA-256": "087b246a79d9251702ed3af47d218e7e8d30798432d6b30f99b17332f2aa4c05"
+    },
+    {
+      "路径": "changgeng-automation-advisor/THIRD-PARTY-NOTICES.txt",
+      "字节": 682,
+      "SHA-256": "5aa018a23ec82c5a2bb80ae69b0239fb22192ffd6517f3f698c05f549efc5b20"
+    },
+    {
+      "路径": "changgeng-automation-advisor/examples/ERP实施方案.json",
+      "字节": 2390,
+      "SHA-256": "9bb7f101ecaa38dcf4a406da5746b169feba7165e72ab109c9ea1d80c8a56e8e"
+    },
+    {
+      "路径": "changgeng-automation-advisor/examples/make_orders_fixture.py",
+      "字节": 4252,
+      "SHA-256": "5b6f24c16473ff9e617d97c6a8b7b8d1f9cbcf8d5b99e216c4f28262b174834b"
+    },
+    {
+      "路径": "changgeng-automation-advisor/examples/订单配置.json",
+      "字节": 372,
+      "SHA-256": "f51644ee6465adacf592f88b7397dc227cd25c4fbd64b9bbdd597ce7405461ff"
+    },
+    {
+      "路径": "changgeng-automation-advisor/examples/试点复盘.json",
+      "字节": 1191,
+      "SHA-256": "b2225227b4edff1ee6a7fc1a8e149e2ecf5e9bf2d3260d9b62fe4646104970fd"
+    },
+    {
+      "路径": "changgeng-automation-advisor/examples/调查与测算.json",
+      "字节": 4068,
+      "SHA-256": "4443137384fbf09427e02b41aefbede6451aec440cd93aeb997b01fb4a3d1f2f"
+    },
+    {
+      "路径": "changgeng-automation-advisor/references/工作手册.md",
+      "字节": 7877,
+      "SHA-256": "199af5c903d7ffb5bbd1c499098b688e571fee4ae4f89d8c8824919c18a75768"
+    },
+    {
+      "路径": "changgeng-automation-advisor/references/测算与试点.md",
+      "字节": 5962,
+      "SHA-256": "ce48081a7cc37f1ecd8bae559763774d16b9a7f743df4e1c0388447b7657ab70"
+    },
+    {
+      "路径": "changgeng-automation-advisor/references/生成订单工具授权.txt",
+      "字节": 2096,
+      "SHA-256": "42a3f2418bc4c55609f49a83467d551f0b69f12200204a48f63fbbc378b5ef29"
+    },
+    {
+      "路径": "changgeng-automation-advisor/references/订单工具.md",
+      "字节": 4621,
+      "SHA-256": "0fb8aca49e3f7a2c5622ef008ae744ef72fafa5e19ea135774ba145cf7aa6fbf"
+    },
+    {
+      "路径": "changgeng-automation-advisor/scripts/advisor.py",
+      "字节": 13992,
+      "SHA-256": "0052afee54ba4c5fd8045e464466b9cf4108d4dba804410b01c7119ce6bec948"
+    },
+    {
+      "路径": "changgeng-automation-advisor/scripts/analysis.py",
+      "字节": 19416,
+      "SHA-256": "26c36d704831f9da6ad07271ecf1ad83a97934fc53236aa6a5e34d468c48feb9"
+    },
+    {
+      "路径": "changgeng-automation-advisor/scripts/archive.py",
+      "字节": 12500,
+      "SHA-256": "70640f8bac99e8525e8a018ba4bfce26d45d006d7eadadf01b58796182b98e6b"
+    },
+    {
+      "路径": "changgeng-automation-advisor/scripts/make_order_tool.py",
+      "字节": 2674,
+      "SHA-256": "a31d61a8ab6a836cc3542c2bbf71f497112574909368cd3ff3af5325337a35e9"
+    },
+    {
+      "路径": "changgeng-automation-advisor/scripts/orders.py",
+      "字节": 26194,
+      "SHA-256": "68b4d38b38a2a45662597af641d9acbeef9e8fee9b8ded075a97bfa8dd70bfbd"
+    },
+    {
+      "路径": "changgeng-automation-advisor/tests/selftest.py",
+      "字节": 31076,
+      "SHA-256": "f270de362d3ca6bb857f8b928d1d49ee1e9561835bfaabb4454702d0124f94bf"
+    }
+  ]
+}

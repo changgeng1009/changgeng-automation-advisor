@@ -1,0 +1,5 @@
+本发行包的代码、文档、配置及合成样例为本品原创。包内未捆绑第三方代码、数据、字体、模型或二进制运行时。
+
+本地命令行依赖 Python 3.10 或更新的 Python 3 及其标准库。Python 和标准库由用户所在环境提供，遵守 Python Software Foundation 及各组件随环境发布的许可。本发行包不会安装依赖。无需 Excel 进程即可核对受支持的 XLSX 副本；若使用 Excel 或其他表格应用查看结果，须自行取得该应用。
+
+生成件来源与授权见 references/生成订单工具授权.txt。示例工作簿由 examples/make_orders_fixture.py 现场生成，内容全为虚构。
